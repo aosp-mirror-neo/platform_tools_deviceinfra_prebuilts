@@ -1,6 +1,6 @@
 drops {
   dest_file: "LICENSE"
-  version: "1236-20250811-040022"
+  version: "1549-20260525-040022"
   version_group: "deviceinfra"
   git_project: "platform/tools/deviceinfra/prebuilts"
   local_drop {
